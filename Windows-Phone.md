@@ -1,6 +1,6 @@
 # Guida rapida per l'installazione dell'ambiente di sviluppo per Windows Phone 8.0#
 
-Requisiti di Sistema:\n
+####Requisiti di Sistema:####
 1. Windows 8.1 Pro (Versioni client di Windows 8 a 64 bit (x64) )
 Hardware:
 1. 6.5 GB di spazio libero su disco rigido
