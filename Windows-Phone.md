@@ -2,18 +2,18 @@
 
 ######Requisiti di Sistema:######
 1. Windows 8.1 Pro (Versioni client di Windows 8 a 64 bit (x64) )
-Hardware:
+######Hardware:######
 1. 6.5 GB di spazio libero su disco rigido
 2. 4 GB di RAM
 3. CPU a 64 bit (x64)
-Emulatore di Windows Phone 8.0
+######Emulatore di Windows Phone 8.0######
 1. Windows 8.0 Pro o Versione successiva
 2. Richiede un processore che supporti SLAT (Second Level Address Translation)
-Ambinte di Sviluppo:
+######Ambinte di Sviluppo:######
 1. Microsoft Visual Studio 2012 Professional, Premium o Ultimate (o versioni successive)
 2. Microsoft Blend
 3. Windows Phone SDK 8.0
-Linguaggio di Programmazione:
+######Linguaggio di Programmazione:######
 1. C#
 
 
