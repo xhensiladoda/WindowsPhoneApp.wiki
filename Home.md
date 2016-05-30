@@ -4,7 +4,7 @@ Guida rapida all'utilizzo delle funzioni di Git GUI
 ## Inizializzare il repository remoto ##
 1. Avviare Git GUI
 2. Selezionare "Clona Archivio Esistente"
-3. Inserire in "Posizione sorgente" l'indirizzo ``` https://bitbucket.org/davide_setti/appsdem ```
+3. Inserire in "Posizione sorgente" l'indirizzo ``` https://github.com/xhensiladoda/WindowsPhoneApp ```
 4. Inserire in "Directory di destionazione" l'indirizzo in cui verrà creata la directory in cui saranno salvati i file e premere "Clona"
 5. Verranno richiesti (3 volte) username e password di Bitbucket: l'username si può scoprire passando il mouse sopra l'icona del profilo, la password va impostata nel profilo
 6. Alla fine si aprirà l'interfaccia di gestione di Git GUI e la cartella selezionata sarà stata popolata
