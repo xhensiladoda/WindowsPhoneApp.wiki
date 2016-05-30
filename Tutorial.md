@@ -1,6 +1,6 @@
 #Tutorial per realizzare un'applicazione per Windows Phone#
 In questa pagina saranno descritti i passi fondamentali per la realizzazione di un’applicazione per Windows Phone.
-Se non avete pronto l'ambiente di sviluppo che include Visual Studio e Blend, allora dovete guardare [Ambiente di Sviluppo per Windows Phone](https://bitbucket.org/davide_setti/appsdem/wiki/Windows%20Phone).
+Se non avete pronto l'ambiente di sviluppo che include Visual Studio e Blend, allora dovete guardare [Ambiente di Sviluppo per Windows Phone](https://github.com/xhensiladoda/WindowsPhoneApp/wiki/Windows-Phone).
 
 L’applicazione ha lo scopo di poter visualizzare una mappa geografica e anche di poter scattare una foto che eventualmente potrebbe essere utilizzata a seconda delle necessità. Per fare questo è importante aggiungere queste funzionalità al progetto. Andare quindi Properties e aprire il file *WMAppManifest.xml*. Poi andare in Funzionalità e selezionare **ID_CAP_ISV_CAMERA**, **ID_CAP_LOCATION**, **ID_CAP_MAP**, **ID_CAP_MEDIALIV_PHOTO**.
 
