@@ -27,6 +27,7 @@ Per eseguire operazioni di modifica Git richiede un utente.
 2. Selezionare "Modifica/Opzioni..."
 3. Compilare i campi "Nome Utente" ed "Indirizzo Email" per "Tutti gli archivi"
 4. Premere "Salva"
+
 ## Ricevere ed Inviare modifiche ##
 ### Ricevere modifiche ###
 1. Aprire con Git GUI l'archivio di progetto
@@ -34,6 +35,7 @@ Per eseguire operazioni di modifica Git richiede un utente.
 3. Selezionare "Fusione (Merge)/Fusione locale..."
 4. Nella finestra di Merge selezionare "Duplicato locale di ramo remoto"
 5. Selezionare "origin/master" e premere "Fusione (Merge)"
+
 ### Inviare modifiche ###
 1. Aprire con Git GUI l'archivio di progetto
 2. Selezionare nella sezione "Modifiche non preparate" i file modificati da inviare
