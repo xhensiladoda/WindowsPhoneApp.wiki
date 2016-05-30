@@ -1,5 +1,3 @@
-Welcome to the WindowsPhoneApp wiki!
-
 # Git GUI #
 Guida rapida all'utilizzo delle funzioni di Git GUI
 
